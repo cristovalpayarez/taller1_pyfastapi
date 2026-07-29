@@ -13,12 +13,8 @@ def request_data():
     }
 
 def display_message(message):
-    icons = {
-        "success": "[✔]",
-        "error": "[✖]",
-        "info": "[ℹ]"
-    }
-    print(f"{icons.get(message['type'], '[?]')} {message['text']}")
+    icons = {"success": "✅ ", "error": "⚠️ ", "info": "ℹ️ "}
+    print(f"{icons.get(message['type'], '')} {message['text']}")
 
 def display_trainees(trainees):
     if not trainees:
